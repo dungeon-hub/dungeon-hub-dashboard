@@ -106,6 +106,30 @@ export const routes: Routes = [
 			),
 	},
 	{
+		path: "server/:serverId/skill-events",
+		canActivate: [authGuard],
+		loadComponent: () =>
+			import("./features/skill-event/skill-event-list.component").then(
+				(m) => m.SkillEventListComponent,
+			),
+	},
+	{
+		path: "server/:serverId/skill-event/create",
+		canActivate: [authGuard],
+		loadComponent: () =>
+			import("./features/skill-event/skill-event-create.component").then(
+				(m) => m.SkillEventCreateComponent,
+			),
+	},
+	{
+		path: "server/:serverId/skill-event/:eventId",
+		canActivate: [authGuard],
+		loadComponent: () =>
+			import("./features/skill-event/skill-event-detail.component").then(
+				(m) => m.SkillEventDetailComponent,
+			),
+	},
+	{
 		path: "server/:serverId/carry-types",
 		canActivate: [authGuard],
 		loadComponent: () =>
