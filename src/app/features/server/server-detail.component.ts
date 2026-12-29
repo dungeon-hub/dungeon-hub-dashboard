@@ -174,6 +174,24 @@ import { DiscordGuildService } from "../../core/services/discord-guild.service";
       </div>
 
 
+      <!-- Role Groups Section -->
+      <div class="card mb-8">
+        <div class="flex justify-between items-center mb-6">
+          <h3 class="text-2xl font-semibold">Role Groups</h3>
+        </div>
+
+        <p class="text-gray-400 mb-4">
+          Automatically grant a group role to members who have a specific source role.
+        </p>
+
+        <a
+          [routerLink]="['/server', serverId, 'role-groups']"
+          class="btn btn-primary"
+        >
+          Manage Role Groups
+        </a>
+      </div>
+
       <!-- Static Messages Section -->
       <div class="card mb-8">
         <div class="flex justify-between items-center mb-6">

@@ -106,6 +106,14 @@ export const routes: Routes = [
 			),
 	},
 	{
+		path: "server/:serverId/role-groups",
+		canActivate: [authGuard],
+		loadComponent: () =>
+			import("./features/role-group/role-group-list.component").then(
+				(m) => m.RoleGroupListComponent,
+			),
+	},
+	{
 		path: "server/:serverId/carry-types",
 		canActivate: [authGuard],
 		loadComponent: () =>
