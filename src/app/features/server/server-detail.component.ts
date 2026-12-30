@@ -209,6 +209,24 @@ import { DiscordGuildService } from "../../core/services/discord-guild.service";
           View All CNT Requests
         </a>
       </div>
+
+      <!-- Skill Events Section -->
+      <div class="card">
+        <div class="flex justify-between items-center mb-6">
+          <h3 class="text-2xl font-semibold">Skill Events</h3>
+        </div>
+
+        <p class="text-gray-400 mb-4">
+          Create and manage Hypixel SkyBlock skill competitions.
+        </p>
+
+        <a
+          [routerLink]="['/server', serverId, 'skill-events']"
+          class="btn btn-primary"
+        >
+          Manage Skill Events
+        </a>
+      </div>
     </div>
   `,
 })
